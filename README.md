@@ -8,7 +8,7 @@ An interactive, responsive celestial portfolio universe with eight discoverable 
 2. Upload **the contents of this ZIP**, not the enclosing folder, to the repository root (`index.html` must appear at the top level).
 3. Open **Settings → Pages**.
 4. Set **Source: Deploy from a branch**, **Branch: main**, **Folder: /(root)**, then Save.
-5. Visit `https://blairyfairy.github.io/Blair-Celestial-Archive/` once Pages finishes publishing.
+5. Visit `https://blairpage.github.io/Blair-Celestial-Archive/` once Pages finishes publishing.
 
 No Node.js, Next.js, React, npm, external APIs, CDN or GitHub Actions required. The celestial scene is a native Canvas rendering of 3D-projected worlds, designed to keep working when WebGL/CDNs are blocked. It is **not** a React Three Fiber or Next.js build. It prioritizes a working GitHub Pages experience.
 
